@@ -1,0 +1,466 @@
+{
+  "defaultLanguage": "fr",
+  "languages": [
+    "fr",
+    "en",
+    "ar"
+  ],
+  "seo": {
+    "title": "Bombay Restaurant | Restaurant Indien Authentique & Saveurs Traditionnelles",
+    "description": "Découvrez le restaurant Bombay. Profitez de notre service sur place, vente à emporter et réservations de groupe pour savourer une cuisine indienne authentique.",
+    "keywords": [
+      "Bombay restaurant",
+      "restaurant indien",
+      "cuisine indienne",
+      "vente a emporter",
+      "reservation table",
+      "restaurant Tunis"
+    ]
+  },
+  "content": {
+    "fr": {
+      "metaTitle": "Bombay Restaurant | Restaurant Indien Authentique & Saveurs Traditionnelles",
+      "metaDescription": "Découvrez le restaurant Bombay. Profitez de notre service sur place, vente à emporter et réservations de groupe pour savourer une cuisine indienne authentique.",
+      "nav": {
+        "about": "A propos",
+        "services": "Services",
+        "gallery": "Galerie",
+        "reviews": "Avis",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Restaurant Indien Authentique",
+        "title": "Bombay Restaurant - Une Expérience Culinaire Unique",
+        "subtitle": "Découvrez les saveurs authentiques de la cuisine indienne traditionnelle.",
+        "description": "Bienvenue chez Bombay. Nous vous proposons une immersion gastronomique unique à travers une carte riche en saveurs, des ingrédients sélectionnés avec soin et un accueil chaleureux pour tous vos repas.",
+        "primaryCta": "Contacter sur WhatsApp",
+        "secondaryCta": "Voir les services"
+      },
+      "about": {
+        "eyebrow": "A propos",
+        "title": "À Propos de Notre Restaurant",
+        "body": "Situé au cœur de la région tunisoise, le restaurant Bombay vous invite à un voyage gustatif inoubliable. Notre équipe met tout en œuvre pour vous offrir une cuisine soignée, une présentation moderne et un service irréprochable afin de transformer chaque repas en un moment de partage exceptionnel."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Nos Services Restauration",
+        "intro": "Pour répondre à toutes vos envies gourmandes, nous vous proposons des options adaptées à votre rythme et à vos événements.",
+        "items": [
+          {
+            "title": "Service sur place",
+            "description": "Profitez d'une ambiance chaleureuse et d'un cadre soigné pour déguster nos spécialités dès leur sortie des cuisines."
+          },
+          {
+            "title": "Vente à emporter",
+            "description": "Emportez vos plats préférés et savourez la qualité de notre cuisine indienne directement chez vous ou au bureau."
+          },
+          {
+            "title": "Réservations locales",
+            "description": "Réservez facilement votre table à l'avance pour garantir votre place et passer un moment en toute sérénité."
+          },
+          {
+            "title": "Commandes pour groupes",
+            "description": "Un service sur mesure pour vos événements familiaux ou professionnels avec des menus adaptés à vos besoins."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Points forts",
+        "title": "Pourquoi Choisir Bombay",
+        "items": [
+          {
+            "title": "Saveurs Authentiques",
+            "description": "Des recettes traditionnelles préparées avec passion pour un voyage culinaire unique."
+          },
+          {
+            "title": "Accès & Contact Rapide",
+            "description": "Retrouvez-nous facilement grâce à notre géolocalisation et réservez en un clic."
+          },
+          {
+            "title": "Accueil Convivial",
+            "description": "Une équipe attentionnée pour vous garantir une expérience mémorable à chaque visite."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Galerie",
+        "title": "Notre Galerie Photos",
+        "intro": "Découvrez l'ambiance de notre restaurant et un aperçu de nos créations culinaires en images.",
+        "captions": [
+          "Notre salle de restaurant accueillante",
+          "Plats traditionnels riches en couleurs",
+          "Sélection d'épices et d'ingrédients frais",
+          "Tables dressées pour vos groupes"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Avis de Nos Clients",
+        "summary": "Découvrez les retours d'expérience de nos visiteurs et partagez le vôtre après votre passage."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Contactez-Nous",
+        "intro": "Une question, une réservation ou une commande spécifique ? Notre équipe est à votre entière disposition."
+      },
+      "form": {
+        "title": "Envoyer un Message",
+        "intro": "Remplissez ce formulaire pour nous transmettre votre demande directement par WhatsApp."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Questions Fréquentes",
+        "items": [
+          {
+            "question": "Où se trouve le restaurant Bombay ?",
+            "answer": "Le restaurant est idéalement situé et facilement accessible via la carte Google Maps fournie sur notre site."
+          },
+          {
+            "question": "Comment puis-je réserver une table ?",
+            "answer": "Vous pouvez effectuer une réservation locale en nous contactant directement par téléphone ou via WhatsApp."
+          },
+          {
+            "question": "Proposez-vous des options à emporter ?",
+            "answer": "Oui, notre service de vente à emporter vous permet de commander et de récupérer vos plats directement au restaurant."
+          },
+          {
+            "question": "Est-il possible de réserver pour un grand groupe ?",
+            "answer": "Absolument, nous accueillons les groupes et adaptons nos formules pour vos repas de famille ou d'affaires."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "Bombay - L'art de la cuisine indienne à votre table."
+      },
+      "ui": {
+        "navAbout": "A propos",
+        "navServices": "Services",
+        "navGallery": "Galerie",
+        "navReviews": "Avis",
+        "navContact": "Contact",
+        "languageLabel": "Langue",
+        "addressLabel": "Adresse",
+        "phoneLabel": "Telephone",
+        "emailLabel": "Email",
+        "hoursLabel": "Horaires",
+        "ratingLabel": "Note",
+        "openMap": "Ouvrir la carte",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Nom",
+        "formPhoneLabel": "Telephone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Envoyer sur WhatsApp",
+        "formNamePlaceholder": "Votre nom",
+        "formPhonePlaceholder": "Votre numero",
+        "formMessagePlaceholder": "Bonjour, je souhaite obtenir plus d informations sur vos services.",
+        "noHours": "Horaires communiques sur demande",
+        "galleryBadge": "Photos",
+        "featureBadge": "Atouts",
+        "reviewBadge": "Confiance",
+        "contactBadge": "Disponible",
+        "faqBadge": "Questions",
+        "viewOnMaps": "Voir sur Google Maps",
+        "viewReviews": "Voir les avis Google",
+        "writeReview": "Laisser un avis",
+        "callNow": "Appeler maintenant",
+        "sendOnWhatsapp": "Demarrer sur WhatsApp"
+      }
+    },
+    "en": {
+      "metaTitle": "Bombay Restaurant | Restaurant Indien Authentique & Saveurs Traditionnelles",
+      "metaDescription": "Découvrez le restaurant Bombay. Profitez de notre service sur place, vente à emporter et réservations de groupe pour savourer une cuisine indienne authentique.",
+      "nav": {
+        "about": "About",
+        "services": "Services",
+        "gallery": "Gallery",
+        "reviews": "Reviews",
+        "contact": "Contact"
+      },
+      "hero": {
+        "eyebrow": "Authentic Indian Restaurant",
+        "title": "Bombay Restaurant - A Unique Culinary Journey",
+        "subtitle": "Discover the true flavors of traditional Indian cuisine.",
+        "description": "Welcome to Bombay. We offer an authentic gastronomic immersion featuring a rich menu, carefully selected ingredients, and a warm atmosphere for all your dining occasions.",
+        "primaryCta": "Contact on WhatsApp",
+        "secondaryCta": "View services"
+      },
+      "about": {
+        "eyebrow": "About",
+        "title": "About Our Restaurant",
+        "body": "Located in the Tunis area, Bombay Restaurant invites you to an unforgettable taste experience. Our team is dedicated to providing meticulously prepared dishes, modern presentation, and flawless service to make every meal a special occasion."
+      },
+      "services": {
+        "eyebrow": "Services",
+        "title": "Our Dining Services",
+        "intro": "To satisfy all your culinary cravings, we provide flexible options tailored to your schedule and events.",
+        "items": [
+          {
+            "title": "Dine-in Service",
+            "description": "Enjoy a warm and welcoming atmosphere while tasting our specialties fresh from the kitchen."
+          },
+          {
+            "title": "Takeaway Service",
+            "description": "Take your favorite dishes with you and enjoy high-quality Indian cuisine at home or in the office."
+          },
+          {
+            "title": "Local Reservations",
+            "description": "Easily book your table in advance to secure your spot and enjoy a stress-free dining experience."
+          },
+          {
+            "title": "Group Orders",
+            "description": "Customized catering and set menus designed specifically for your family gatherings or corporate events."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "Highlights",
+        "title": "Why Choose Bombay",
+        "items": [
+          {
+            "title": "Authentic Flavors",
+            "description": "Traditional recipes prepared with passion for a genuinely unique culinary journey."
+          },
+          {
+            "title": "Quick Contact & Location",
+            "description": "Find us effortlessly with our direct map location and get in touch in just one click."
+          },
+          {
+            "title": "Warm Hospitality",
+            "description": "An attentive team focused on delivering a memorable experience during every single visit."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "Gallery",
+        "title": "Our Photo Gallery",
+        "intro": "Browse through our gallery to get a glimpse of our cozy ambiance and beautifully presented dishes.",
+        "captions": [
+          "Our welcoming dining room setup",
+          "Colorful and authentic traditional dishes",
+          "Selection of fresh spices and ingredients",
+          "Tables arranged for group events"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "Reputation",
+        "title": "Customer Reviews",
+        "summary": "Read about our guests' experiences and feel free to share your feedback after dining with us."
+      },
+      "contact": {
+        "eyebrow": "Contact",
+        "title": "Contact Us",
+        "intro": "Have a question, want to book a table, or place a group order? Our team is ready to assist you."
+      },
+      "form": {
+        "title": "Send a Message",
+        "intro": "Fill out the form below to send your request directly to us via WhatsApp."
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently Asked Questions",
+        "items": [
+          {
+            "question": "Where is Bombay Restaurant located?",
+            "answer": "Our restaurant is conveniently located and easily accessible via the Google Maps link on our website."
+          },
+          {
+            "question": "How can I book a table?",
+            "answer": "You can easily make a local reservation by calling us directly or messaging us through WhatsApp."
+          },
+          {
+            "question": "Do you offer takeaway options?",
+            "answer": "Yes, our takeaway service allows you to place your order and pick it up directly from the restaurant."
+          },
+          {
+            "question": "Can you accommodate large group bookings?",
+            "answer": "Absolutely, we welcome group events and can adapt our menus to suit family or corporate gatherings."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "Bombay - Bringing the art of Indian cuisine to your table."
+      },
+      "ui": {
+        "navAbout": "About",
+        "navServices": "Services",
+        "navGallery": "Gallery",
+        "navReviews": "Reviews",
+        "navContact": "Contact",
+        "languageLabel": "Language",
+        "addressLabel": "Address",
+        "phoneLabel": "Phone",
+        "emailLabel": "Email",
+        "hoursLabel": "Hours",
+        "ratingLabel": "Rating",
+        "openMap": "Open map",
+        "whatsAppLabel": "WhatsApp",
+        "formNameLabel": "Name",
+        "formPhoneLabel": "Phone",
+        "formMessageLabel": "Message",
+        "formSubmitLabel": "Send on WhatsApp",
+        "formNamePlaceholder": "Your name",
+        "formPhonePlaceholder": "Your phone number",
+        "formMessagePlaceholder": "Hello, I would like more information about your services.",
+        "noHours": "Hours available on request",
+        "galleryBadge": "Photos",
+        "featureBadge": "Highlights",
+        "reviewBadge": "Trust",
+        "contactBadge": "Available",
+        "faqBadge": "FAQ",
+        "viewOnMaps": "View on Google Maps",
+        "viewReviews": "Read Google reviews",
+        "writeReview": "Leave a review",
+        "callNow": "Call now",
+        "sendOnWhatsapp": "Start on WhatsApp"
+      }
+    },
+    "ar": {
+      "metaTitle": "Bombay Restaurant | Restaurant Indien Authentique & Saveurs Traditionnelles",
+      "metaDescription": "Découvrez le restaurant Bombay. Profitez de notre service sur place, vente à emporter et réservations de groupe pour savourer une cuisine indienne authentique.",
+      "nav": {
+        "about": "من نحن",
+        "services": "الخدمات",
+        "gallery": "المعرض",
+        "reviews": "التقييم",
+        "contact": "تواصل"
+      },
+      "hero": {
+        "eyebrow": "مطعم هندي أصيل",
+        "title": "مطعم بومباي - تجربة طهي فريدة من نوعها",
+        "subtitle": "اكتشف النكهات الحقيقية للمطبخ الهندي التقليدي.",
+        "description": "مرحباً بكم في مطعم بومباي. نقدم لكم تجربة طعام استثنائية من خلال قائمة غنية بالنكهات، ومكونات مختارة بعناية، واستقبال دافئ لكل وجباتكم.",
+        "primaryCta": "تواصل عبر واتساب",
+        "secondaryCta": "عرض الخدمات"
+      },
+      "about": {
+        "eyebrow": "من نحن",
+        "title": "لمحة عن مطعمنا",
+        "body": "يقع مطعم بومباي في منطقة تونس، ويدعوكم لرحلة مذاق لا تُنسى. يحرص فريقنا على تقديم أطباق متقنة، وعرض عصري، وخدمة مثالية لتحويل كل وجبة إلى لحظة مشاركة مميزة."
+      },
+      "services": {
+        "eyebrow": "الخدمات",
+        "title": "خدماتنا المتاحة",
+        "intro": "لتلبية جميع رغباتكم، نقدم خيارات متنوعة تتناسب مع أوقاتكم ومناسباتكم المختلفة.",
+        "items": [
+          {
+            "title": "الخدمة داخل المطعم",
+            "description": "استمتع بأجواء دافئة ومريحة لتناول تخصصاتنا الطازجة فور خروجها من المطبخ."
+          },
+          {
+            "title": "الطلبات الخارجية",
+            "description": "خذ أطباقك المفضلة واستمتع بجودة المطبخ الهندي مباشرة في منزلك أو مكتبك."
+          },
+          {
+            "title": "الحجوزات المحلية",
+            "description": "احجز طاولتك بسهولة مسبقاً لضمان مكانك وقضاء وقت ممتع بكل راحة بال."
+          },
+          {
+            "title": "طلبات المجموعات",
+            "description": "خدمة مخصصة للمناسبات العائلية أو المهنية مع قوائم طعام تلبي كافة احتياجاتكم."
+          }
+        ]
+      },
+      "highlights": {
+        "eyebrow": "نقاط القوة",
+        "title": "لماذا تختار بومباي",
+        "items": [
+          {
+            "title": "نكهات أصيلة",
+            "description": "وصفات تقليدية محضر بكل شغف لضمان رحلة طهي فريدة وحقيقية."
+          },
+          {
+            "title": "سهولة الوصول والتواصل",
+            "description": "اعثر علينا بكل سهولة عبر تحديد الموقع الجغرافي وتواصل معنا بنقرة واحدة."
+          },
+          {
+            "title": "استقبال ترحيبي",
+            "description": "فريق عمل يهتم بأدق التفاصيل لضمان تجربة مميزة ومريحة عند كل زيارة."
+          }
+        ]
+      },
+      "gallery": {
+        "eyebrow": "المعرض",
+        "title": "معرض الصور الخاصة بنا",
+        "intro": "تصفح ألبوم الصور لاكتشاف الأجواء الداخلية لمطعمنا ولمحة عن أطباقنا المميزة.",
+        "captions": [
+          "صالة الطعام المريحة والترحيبية لدينا",
+          "أطباق تقليدية غنية بالألوان والنكهات",
+          "مجموعة مختارة من التوابل والمكونات الطازجة",
+          "طاولات مجهزة ومعدة لاستقبال المجموعات"
+        ]
+      },
+      "reviews": {
+        "eyebrow": "السمعة",
+        "title": "آراء عملائنا",
+        "summary": "اطلع على تجارب زوارنا ولا تتردد في مشاركة رأيك الخاص بعد زيارتك لنا."
+      },
+      "contact": {
+        "eyebrow": "تواصل",
+        "title": "اتصل بنا",
+        "intro": "هل لديك أي استفسار، ترغب في حجز طاولة، أو تقديم طلب خاص؟ فريقنا في خدمتكم دائماً."
+      },
+      "form": {
+        "title": "إرسال رسالة",
+        "intro": "يرجى ملء هذا النموذج لإرسال طلبك إلينا مباشرة عبر تطبيق واتساب."
+      },
+      "faq": {
+        "eyebrow": "الأسئلة الشائعة",
+        "title": "الأسئلة الشائعة",
+        "items": [
+          {
+            "question": "أين يقع مطعم بومباي؟",
+            "answer": "يقع المطعم في موقع متميز وسهل الوصول إليه عبر خريطة جوجل مابس المتوفرة على موقعنا."
+          },
+          {
+            "question": "كيف يمكنني حجز طاولة؟",
+            "answer": "يمكنك إجراء حجز محلي عبر الاتصال بنا مباشرة بالهاتف أو من خلال تطبيق واتساب."
+          },
+          {
+            "question": "هل تتوفر لديكم خدمة الوجبات الجاهزة؟",
+            "answer": "نعم، تتيح لك خدمة الطلبات الخارجية طلب أطباقك المفضلة واستلامها مباشرة من المطعم."
+          },
+          {
+            "question": "هل يمكن الحجز للمجموعات الكبيرة؟",
+            "answer": "بالتأكيد، نحن نستقبل المجموعات ونوفر قوائم طعام مخصصة تتناسب مع اللقاءات العائلية أو العمل."
+          }
+        ]
+      },
+      "footer": {
+        "tagline": "بومباي - فن المطبخ الهندي الأصيل على طاولتكم."
+      },
+      "ui": {
+        "navAbout": "من نحن",
+        "navServices": "الخدمات",
+        "navGallery": "المعرض",
+        "navReviews": "التقييم",
+        "navContact": "تواصل",
+        "languageLabel": "اللغة",
+        "addressLabel": "العنوان",
+        "phoneLabel": "الهاتف",
+        "emailLabel": "البريد",
+        "hoursLabel": "الأوقات",
+        "ratingLabel": "التقييم",
+        "openMap": "فتح الخريطة",
+        "whatsAppLabel": "واتساب",
+        "formNameLabel": "الاسم",
+        "formPhoneLabel": "الهاتف",
+        "formMessageLabel": "الرسالة",
+        "formSubmitLabel": "إرسال عبر واتساب",
+        "formNamePlaceholder": "اسمك",
+        "formPhonePlaceholder": "رقم الهاتف",
+        "formMessagePlaceholder": "مرحباً، أريد معرفة المزيد عن خدماتكم.",
+        "noHours": "ساعات العمل متاحة عند الطلب",
+        "galleryBadge": "صور",
+        "featureBadge": "المزايا",
+        "reviewBadge": "ثقة",
+        "contactBadge": "متاح",
+        "faqBadge": "الأسئلة",
+        "viewOnMaps": "عرض على خرائط Google",
+        "viewReviews": "عرض تقييمات Google",
+        "writeReview": "إضافة تقييم",
+        "callNow": "اتصل الآن",
+        "sendOnWhatsapp": "ابدأ عبر واتساب"
+      }
+    }
+  }
+}
